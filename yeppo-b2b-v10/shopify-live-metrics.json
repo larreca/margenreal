@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-26T14:54:00-03:00",
+  "generatedAt": "2026-12-02T12:12:00-03:00",
   "source": "Shopify Yeppo",
   "currency": "CLP",
   "scope": "b2b_only",
@@ -11,70 +11,265 @@
     "pedido >= 300000 CLP"
   ],
   "audit": {
-    "periodStart": "2026-09-26",
-    "periodEnd": "2026-10-26",
-    "orders": 99,
-    "periodSales": 87685436,
-    "last7Orders": 12,
-    "last7Sales": 17637627,
-    "todayOrders": 0,
-    "todaySales": 0,
-    "affectedCustomers": 58,
+    "periodStart": "2026-11-03",
+    "periodEnd": "2026-12-02",
+    "orders": 119,
+    "periodSales": 164638729,
+    "last7Orders": 30,
+    "last7Sales": 55998654,
+    "todayOrders": 1,
+    "todaySales": 437061,
+    "affectedCustomers": 65,
     "newIdentifiableCustomers": 4,
     "unassignedHighValueOrders": 1,
     "customerUniverseAfterUpdate": 323,
     "stockSnapshot": "2026-10-26",
     "stockSkuCount": 2055,
-    "stockB2BAvailableSkuCount": 562
+    "stockB2BAvailableSkuCount": 562,
+    "excludedOrders": 17,
+    "partialCoverage": true,
+    "coverageNote": "Solo pedidos con etiqueta B2B/Mayorista/Por-Mayor/Wholesale/Astroselling o monto >= CLP 300000. No incluye pedidos menores de clientes B2B históricos sin etiqueta; requiere sincronización privada con cartera local."
   },
   "today": {
-    "date": "2026-10-26",
-    "orders": 0,
-    "sales": 0,
-    "aov": 0
+    "date": "2026-12-02",
+    "orders": 1,
+    "sales": 437061,
+    "aov": 437061
   },
   "sales7": [
     {
-      "date": "2026-10-20",
-      "orders": 0,
-      "sales": 0,
-      "aov": 0
+      "date": "2026-11-26",
+      "orders": 7,
+      "sales": 14391646,
+      "aov": 2055949.4285714286
     },
     {
-      "date": "2026-10-21",
-      "orders": 1,
-      "sales": 30480,
-      "aov": 30480
+      "date": "2026-11-27",
+      "orders": 3,
+      "sales": 1451249,
+      "aov": 483749.6666666667
     },
     {
-      "date": "2026-10-22",
+      "date": "2026-11-28",
       "orders": 4,
-      "sales": 5966446,
-      "aov": 1491611.5
+      "sales": 1538354,
+      "aov": 384588.5
     },
     {
-      "date": "2026-10-23",
-      "orders": 4,
-      "sales": 10762687,
-      "aov": 2690671.75
+      "date": "2026-11-29",
+      "orders": 3,
+      "sales": 1956868,
+      "aov": 652289.3333333334
     },
     {
-      "date": "2026-10-24",
+      "date": "2026-11-30",
+      "orders": 5,
+      "sales": 31937050,
+      "aov": 6387410
+    },
+    {
+      "date": "2026-12-01",
+      "orders": 7,
+      "sales": 4286426,
+      "aov": 612346.5714285715
+    },
+    {
+      "date": "2026-12-02",
       "orders": 1,
-      "sales": 480654,
-      "aov": 480654
-    },
-    {
-      "date": "2026-10-25",
-      "orders": 2,
-      "sales": 397360,
-      "aov": 198680
-    },
-    {
-      "date": "2026-10-26",
-      "orders": 0,
-      "sales": 0,
-      "aov": 0
+      "sales": 437061,
+      "aov": 437061
     }
-  ]
+  ],
+  "salesDaily": [
+    {
+      "date": "2026-11-03",
+      "orders": 5,
+      "sales": 7774389,
+      "aov": 1554877.8
+    },
+    {
+      "date": "2026-11-04",
+      "orders": 4,
+      "sales": 1456093,
+      "aov": 364023.25
+    },
+    {
+      "date": "2026-11-05",
+      "orders": 5,
+      "sales": 3841096,
+      "aov": 768219.2
+    },
+    {
+      "date": "2026-11-06",
+      "orders": 1,
+      "sales": 1350730,
+      "aov": 1350730
+    },
+    {
+      "date": "2026-11-07",
+      "orders": 1,
+      "sales": 375312,
+      "aov": 375312
+    },
+    {
+      "date": "2026-11-08",
+      "orders": 1,
+      "sales": 1911091,
+      "aov": 1911091
+    },
+    {
+      "date": "2026-11-09",
+      "orders": 4,
+      "sales": 1731357,
+      "aov": 432839.25
+    },
+    {
+      "date": "2026-11-10",
+      "orders": 8,
+      "sales": 6721863,
+      "aov": 840232.875
+    },
+    {
+      "date": "2026-11-11",
+      "orders": 5,
+      "sales": 2862466,
+      "aov": 572493.2
+    },
+    {
+      "date": "2026-11-12",
+      "orders": 3,
+      "sales": 5429567,
+      "aov": 1809855.6666666667
+    },
+    {
+      "date": "2026-11-13",
+      "orders": 3,
+      "sales": 3188484,
+      "aov": 1062828
+    },
+    {
+      "date": "2026-11-14",
+      "orders": 3,
+      "sales": 1038318,
+      "aov": 346106
+    },
+    {
+      "date": "2026-11-15",
+      "orders": 0,
+      "sales": 0,
+      "aov": 0
+    },
+    {
+      "date": "2026-11-16",
+      "orders": 2,
+      "sales": 2354968,
+      "aov": 1177484
+    },
+    {
+      "date": "2026-11-17",
+      "orders": 2,
+      "sales": 2098614,
+      "aov": 1049307
+    },
+    {
+      "date": "2026-11-18",
+      "orders": 2,
+      "sales": 4069966,
+      "aov": 2034983
+    },
+    {
+      "date": "2026-11-19",
+      "orders": 1,
+      "sales": 1100432,
+      "aov": 1100432
+    },
+    {
+      "date": "2026-11-20",
+      "orders": 4,
+      "sales": 4915101,
+      "aov": 1228775.25
+    },
+    {
+      "date": "2026-11-21",
+      "orders": 1,
+      "sales": 442221,
+      "aov": 442221
+    },
+    {
+      "date": "2026-11-22",
+      "orders": 1,
+      "sales": 1649052,
+      "aov": 1649052
+    },
+    {
+      "date": "2026-11-23",
+      "orders": 3,
+      "sales": 2892422,
+      "aov": 964140.6666666666
+    },
+    {
+      "date": "2026-11-24",
+      "orders": 22,
+      "sales": 39917576,
+      "aov": 1814435.2727272727
+    },
+    {
+      "date": "2026-11-25",
+      "orders": 8,
+      "sales": 11518957,
+      "aov": 1439869.625
+    },
+    {
+      "date": "2026-11-26",
+      "orders": 7,
+      "sales": 14391646,
+      "aov": 2055949.4285714286
+    },
+    {
+      "date": "2026-11-27",
+      "orders": 3,
+      "sales": 1451249,
+      "aov": 483749.6666666667
+    },
+    {
+      "date": "2026-11-28",
+      "orders": 4,
+      "sales": 1538354,
+      "aov": 384588.5
+    },
+    {
+      "date": "2026-11-29",
+      "orders": 3,
+      "sales": 1956868,
+      "aov": 652289.3333333334
+    },
+    {
+      "date": "2026-11-30",
+      "orders": 5,
+      "sales": 31937050,
+      "aov": 6387410
+    },
+    {
+      "date": "2026-12-01",
+      "orders": 7,
+      "sales": 4286426,
+      "aov": 612346.5714285715
+    },
+    {
+      "date": "2026-12-02",
+      "orders": 1,
+      "sales": 437061,
+      "aov": 437061
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "dateFrom": "2026-11-03",
+    "dateTo": "2026-12-02",
+    "criteria": "Pedidos con etiquetas B2B o total >= 300000 CLP",
+    "historicalB2BClientOrders": "not_fully_included",
+    "customerPersonalDataPublished": false,
+    "inventoryLastVerifiedAt": "2026-10-26",
+    "notes": "Requiere importar historial individual del CRM cifrado para completar clientes B2B y sus pedidos sin etiqueta."
+  }
 }
